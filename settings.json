@@ -1,0 +1,24 @@
+{
+    "bot_name": "SasanianEmpire",
+    "welcome_text": "سلام {name}! 👋\nبه ربات SasanianEmpire خوش آمدید.",
+    "card_number": "",
+    "card_owner": "",
+    "min_topup": 10000,
+    "payment_instructions": "لطفاً مبلغ را به شماره کارت زیر واریز کرده و تصویر رسید را ارسال کنید.",
+    "force_join_channels": [],
+    "menu_buttons": [
+        {"text": "🛒 خرید کانفیگ"},
+        {"text": "🎁 کانفیگ تست"},
+        {"text": "💰 کیف پول"},
+        {"text": "📋 سفارشات من"},
+        {"text": "📜 کانفیگ‌های من"},
+        {"text": "🔗 دعوت دوستان"},
+        {"text": "📞 پشتیبانی"},
+        {"text": "👤 حساب کاربری"}
+    ],
+    "support_text": "برای پشتیبانی با ادمین تماس بگیرید.",
+    "trial_config_limit": 1,
+    "admin_ids": [],
+    "referral_bonus": 0,
+    "low_stock_threshold": 3
+}
